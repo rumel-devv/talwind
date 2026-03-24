@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price":"$20/Month",
+    "duration": "1 Month",
+    "features": [
+      "Access to gym equipment",
+      "Locker facility",
+      "Free Wi-Fi",
+      "Basic workout guidance"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "popular":true,
+    "price": "$40/Month",
+    "duration": "1 Month",
+    "features": [
+      "All Basic Plan features",
+      "Personal trainer (2 days/week)",
+      "Diet plan",
+      "Group classes (Yoga, Cardio)",
+      "Steam bath access"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price":"$80/Month",
+    "duration": "1 Month",
+    "features": [
+      "All Standard Plan features",
+      "Personal trainer (daily)",
+      "Customized diet plan",
+      "24/7 gym access",
+      "Massage & recovery session",
+      "Priority support"
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "marks": {
+      "physics": 85,
+      "chemistry": 92,
+      "math": 78
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ethan Smith",
+    "marks": {
+      "physics": 74,
+      "chemistry": 81,
+      "math": 89
+    }
+  },
+  {
+    "id": 3,
+    "name": "Maya Patel",
+    "marks": {
+      "physics": 90,
+      "chemistry": 88,
+      "math": 95
+    }
+  },
+  {
+    "id": 4,
+    "name": "Liam O'Connor",
+    "marks": {
+      "physics": 68,
+      "chemistry": 75,
+      "math": 70
+    }
+  },
+  {
+    "id": 5,
+    "name": "Sophia Chen",
+    "marks": {
+      "physics": 92,
+      "chemistry": 94,
+      "math": 99
+    }
+  },
+  {
+    "id": 6,
+    "name": "Noah Williams",
+    "marks": {
+      "physics": 81,
+      "chemistry": 79,
+      "math": 84
+    }
+  },
+  {
+    "id": 7,
+    "name": "Isabella Garcia",
+    "marks": {
+      "physics": 77,
+      "chemistry": 85,
+      "math": 82
+    }
+  },
+  {
+    "id": 8,
+    "name": "Lucas Brown",
+    "marks": {
+      "physics": 88,
+      "chemistry": 82,
+      "math": 91
+    }
+  },
+  {
+    "id": 9,
+    "name": "Mia Martinez",
+    "marks": {
+      "physics": 73,
+      "chemistry": 70,
+      "math": 76
+    }
+  },
+  {
+    "id": 10,
+    "name": "James Wilson",
+    "marks": {
+      "physics": 95,
+      "chemistry": 91,
+      "math": 88
+    }
+  }
+]

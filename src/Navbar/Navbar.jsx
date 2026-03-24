@@ -1,5 +1,7 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Link from './Link';
+import { Menu,X } from 'lucide-react';
+
 
 
 const navItems = [
@@ -32,10 +34,25 @@ const navItems = [
 
 
 const Navbar = () => {
+
+  const [open,setOpen] = useState(false)
+  const Links = navItems.map(nav => <Link key={nav.id} nav={nav} ></Link>)
+
     return (
-        <nav>
-      <ul className='flex'>
-          {navItems.map(nav => <Link key={nav.id} nav={nav} ></Link>)}
+        <nav className='flex gap-3 justify-between mx-5 my-4'>
+         <span className='flex gap-4' onClick={() => {setOpen(!open)}}>
+         {open ?
+          <X className='md:hidden'></X> 
+          : <Menu className='md:hidden'></Menu>}
+           <ul className={`md:hidden absolute duration-1000 
+            ${open? 'top-10' : '-top-64'}
+               `}>
+            {Links}
+           </ul>
+           <h2 className='text-2xl text-blue-700'>PikaChu</h2>
+         </span>
+      <ul className='md:flex hidden'>
+          {Links}
       </ul>
 
         {/* <ul className='flex'>
@@ -49,6 +66,7 @@ const Navbar = () => {
                 <li className='mr-6' ><a href="/about">About</a></li>
                 <li className='mr-6' ><a href="/blog">Blog</a></li>
             </ul> */}
+            <button className='bg-blue-700 text-white py-1 px-3.5 rounded-xs'>Sign In</button>
         </nav>
     );
 };
